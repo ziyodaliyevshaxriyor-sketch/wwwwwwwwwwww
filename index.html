@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EagleWay Trucking Application</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0A2A57;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .wrapper {
+      max-width: 550px;
+      margin: 40px auto;
+      background: #132D5A;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .logo img {
+      width: 180px;
+      filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.4));
+    }
+
+    label {
+      font-size: 15px;
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 8px;
+      border: none;
+      background: #0F2347;
+      color: white;
+      font-size: 15px;
+    }
+
+    input::placeholder {
+      color: #AFC6E8;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      background: #FBBF24;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      border-radius: 10px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #FFD260;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="logo.png" alt="EagleWay Trucking Logo">
+    </div>
+
+    <!-- FORM START -->
+    <form>
+
+      <label>Full Name</label>
+      <input type="text" placeholder="John Doe">
+
+      <label>Phone Number</label>
+      <input type="number" placeholder="Only numbers">
+
+      <label>Email Address</label>
+      <input type="email" placeholder="example@gmail.com">
+
+      <label>Nationality</label>
+      <input type="text" placeholder="Your nationality">
+
+      <label>OTR Experience (Years)</label>
+      <input type="number" placeholder="0">
+
+      <label>Weekly Miles</label>
+      <select>
+        <option value="">Select</option>
+        <option>4000</option>
+        <option>4500</option>
+        <option>5000</option>
+      </select>
+
+      <label>ELD</label>
+      <select>
+        <option>Agreed</option>
+      </select>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+
+</body>
+
+</html>
